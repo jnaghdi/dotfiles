@@ -1,0 +1,7 @@
+# Ignore everything by default
+*
+
+# Whitelist only the files we want to track
+!.gitignore
+!.bashrc
+!install.sh
